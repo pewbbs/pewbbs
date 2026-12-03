@@ -1,68 +1,133 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Pablito Torres</h1>
+&#x20;\<div align="center">
+&#x20; \<h1>Pablito Torres\</h1>
+&#x20; \<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
+&#x20;   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=900&color=31D7FF&center=true&vCenter=true&width=720&lines=Full-Stack+Developer;AI+Builder+%26+Automation+Enthusiast;Building+Web+Apps+%26+Practical+AI+Tools;Turning+Ideas+Into+Useful+Software](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=22\&duration=2600\&pause=900\&color=31D7FF\&center=true\&vCenter=true\&width=720\&lines=Full-Stack+Developer;AI+Builder+%26+Automation+Enthusiast;Building+Web+Apps+%26+Practical+AI+Tools;Turning+Ideas+Into+Useful+Software)" alt="Animated introduction" />
+&#x20; \</a>
+\</div>
 
-<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+\<p align="center">
+&#x20; \<a href="[https://github.com/pewbbs?tab=followers](https://github.com/pewbbs?tab=followers)">
+&#x20;   \<img src="[https://img.shields.io/github/followers/pewbbs?style=for-the-badge&logo=github&label=Follow&color=111827&labelColor=31D7FF](https://img.shields.io/github/followers/pewbbs?style=for-the-badge\&logo=github\&label=Follow\&color=111827\&labelColor=31D7FF)" alt="GitHub followers" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/pewbbs?tab=repositories](https://github.com/pewbbs?tab=repositories)">
+&#x20;   \<img src="[https://img.shields.io/badge/Explore-GitHub_Projects-8B5CF6?style=for-the-badge&logo=github](https://img.shields.io/badge/Explore-GitHub_Projects-8B5CF6?style=for-the-badge\&logo=github)" alt="GitHub projects" />
+&#x20; \</a>
+&#x20; \<a href="[https://onlypabs.com](https://onlypabs.com)">
+&#x20;   \<img src="[https://img.shields.io/badge/Website-onlypabs.com-34D399?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Website-onlypabs.com-34D399?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Personal website" />
+&#x20; \</a>
+\</p>
 
+\<p align="center">
+&#x20; I build full-stack web applications, AI-powered tools, business systems, and workflow automations. I enjoy turning ideas into practical software, exploring emerging technologies, and building solutions that make everyday work easier.
+\</p>
 
-<h2>Selected work</h2>
+---
 
-<table width="100%">
-<tr>
-<td width="58%" valign="top">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=pewbbs&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F106070066%3Fu%3D16143fd13b3113f2bd38d8b6d0e0e7f45d64e99e%26v%3D4&repos=pewbbs%2Fpennybara-site%2Cpewbbs%2FPOS-ONLY-Inventory-POS-VERSION-2&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=pewbbs&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F106070066%3Fu%3D16143fd13b3113f2bd38d8b6d0e0e7f45d64e99e%26v%3D4&repos=pewbbs%2Fpennybara-site%2Cpewbbs%2FPOS-ONLY-Inventory-POS-VERSION-2&v=recruiter-projects-1&mode=dark" width="100%" alt="Pablito Torres selected projects" />
-</picture>
-</td>
-<td width="42%" valign="top">
-<h3><a href="https://github.com/pewbbs/pennybara-site">pennybara-site</a></h3>
-<p>Pennybara privacy policy and support pages</p>
-<p><sub>HTML · ⭐ 0 · 🍴 0</sub></p>
-<p><a href="https://github.com/pewbbs/pennybara-site">Read the repository →</a></p>
-</td>
-</tr>
-</table>
+## About me
 
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/pewbbs/POS-ONLY-Inventory-POS-VERSION-2">POS-ONLY-Inventory-POS-VERSION-2</a></h3><p>Cloud inventory &amp; point-of-sale for Philippine businesses — Laravel 13 web app with offline cash sales, an Expo/React Native mobile app, and PayMongo</p><p><sub>PHP · ⭐ 0</sub></p></td>
-</tr>
-</table>
+I'm a developer interested in the intersection of software engineering, AI, and automation.
 
-<h2>Technical toolkit</h2>
+My work focuses on building useful applications from the ground up — from backend architecture and database design to frontend interfaces, API integrations, and deployment.
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=pewbbs&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F106070066%3Fu%3D16143fd13b3113f2bd38d8b6d0e0e7f45d64e99e%26v%3D4&v=recruiter-stack-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/stack?username=pewbbs&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F106070066%3Fu%3D16143fd13b3113f2bd38d8b6d0e0e7f45d64e99e%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Pablito Torres technology stack" />
-</picture>
-</p>
+I'm particularly interested in:
 
-<table width="100%">
-<tr>
-<td width="20%" align="center"><strong>PHP</strong><br /><sub>73% of public code</sub></td>
-<td width="20%" align="center"><strong>TypeScript</strong><br /><sub>12% of public code</sub></td>
-<td width="20%" align="center"><strong>Blade</strong><br /><sub>10% of public code</sub></td>
-<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>3% of public code</sub></td>
-<td width="20%" align="center"><strong>CSS</strong><br /><sub>1% of public code</sub></td>
-</tr>
-</table>
+- Full-stack web application development
+- AI-powered applications and intelligent workflows
+- Business automation and system integrations
+- Offline-first applications and productivity tools
+- Building independent products and experimenting with new technologies
 
-<h2>Consistency signal</h2>
+## What I'm building
 
-<p align="center">
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=pewbbs&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F106070066%3Fu%3D16143fd13b3113f2bd38d8b6d0e0e7f45d64e99e%26v%3D4&v=recruiter-heatmap-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/heatmap?username=pewbbs&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F106070066%3Fu%3D16143fd13b3113f2bd38d8b6d0e0e7f45d64e99e%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Pablito Torres contribution activity" />
-</picture>
-</p>
+I'm interested in creating software that solves real problems, improves workflows, and makes technology more accessible.
 
-<hr />
+\<table>
+&#x20; \<tr>
+&#x20;   \<td width="50%" valign="top">
+&#x20;     \<h3>🎬 CINEMATIC OS\</h3>
+&#x20;     \<p>A hybrid AI-powered video production environment focused on connecting creative workflows, Google Flow, and custom application infrastructure.\</p>
+&#x20;     \<p>\<strong>Focus:\</strong> AI video workflows, React, Next.js, Node.js, TypeScript, and PostgreSQL.\</p>
+&#x20;   \</td>
+&#x20;   \<td width="50%" valign="top">
+&#x20;     \<h3>🎞️ OnlyReels\</h3>
+&#x20;     \<p>An AI-powered video editor and social media scheduler designed to automate video cleanup, captions, motion graphics, and publishing.\</p>
+&#x20;     \<p>\<strong>Focus:\</strong> AI-assisted editing, content automation, and social media integrations.\</p>
+&#x20;   \</td>
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td width="50%" valign="top">
+&#x20;     \<h3>🤖 InstaPabs\</h3>
+&#x20;     \<p>A personal Instagram automation platform designed to manage comment-to-DM workflows, private replies, follow CTAs, and link-gated interactions.\</p>
+&#x20;     \<p>\<strong>Focus:\</strong> Laravel, React, Meta API, and automation.\</p>
+&#x20;   \</td>
+&#x20;   \<td width="50%" valign="top">
+&#x20;     \<h3>📊 POSOnly\</h3>
+&#x20;     \<p>A cloud-based POS and inventory management platform designed for retail businesses and food & beverage operations.\</p>
+&#x20;     \<p>\<strong>Focus:\</strong> Business systems, inventory management, and operational workflows.\</p>
+&#x20;   \</td>
+&#x20; \</tr>
+\</table>
 
-<table width="100%">
-<tr>
-<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
-<td width="38%" valign="middle" align="right"><a href="https://github.com/pewbbs">GitHub</a></td>
-</tr>
-</table>
+## Technology stack
 
-<p align="center"><sub>Pablito Torres · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+\<div align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=php,laravel,js,ts,react,nextjs,nodejs,tailwind,mysql,postgres,python,git,github,vite,html,css&perline=8](https://skillicons.dev/icons?i=php,laravel,js,ts,react,nextjs,nodejs,tailwind,mysql,postgres,python,git,github,vite,html,css\&perline=8)" alt="Technology stack" />
+\</div>
+
+\<br />
+
+\<table align="center">
+&#x20; \<tr>
+&#x20;   \<td>\<strong>Frontend\</strong>\</td>
+&#x20;   \<td>React · JavaScript · TypeScript · Blade · Tailwind CSS · Alpine.js\</td>
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td>\<strong>Backend\</strong>\</td>
+&#x20;   \<td>PHP · Laravel · Node.js · Express.js\</td>
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td>\<strong>Databases\</strong>\</td>
+&#x20;   \<td>MySQL · PostgreSQL\</td>
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td>\<strong>Build tools\</strong>\</td>
+&#x20;   \<td>Vite · Git · GitHub\</td>
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td>\<strong>AI & automation\</strong>\</td>
+&#x20;   \<td>AI-assisted development · API integrations · Workflow automation · AI-powered applications\</td>
+&#x20; \</tr>
+&#x20; \<tr>
+&#x20;   \<td>\<strong>Other interests\</strong>\</td>
+&#x20;   \<td>Offline-first applications · PWA · System architecture · Product development\</td>
+&#x20; \</tr>
+\</table>
+
+## GitHub activity
+
+\<div align="center">   \<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=pewbbs&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=pewbbs\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" alt="GitHub statistics" />   \<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=pewbbs&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=pewbbs\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used programming languages" /> \</div>
+
+\<div align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=pewbbs&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=pewbbs\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak" /> \</div>
+
+## Beyond coding
+
+I'm naturally curious and enjoy experimenting with technology. Outside regular development, I spend time exploring AI tools, learning new frameworks, building personal projects, and finding ways to automate repetitive tasks.
+
+I believe the best way to learn is to build, experiment, break things, and improve.
+
+## Let's connect
+
+I'm always interested in connecting with developers, founders, and people building interesting products with technology.
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/pewbbs](https://github.com/pewbbs)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Explore_my_work-111827?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Explore_my_work-111827?style=for-the-badge\&logo=github)" alt="GitHub" />
+&#x20; \</a>
+&#x20; \<a href="[https://onlypabs.com](https://onlypabs.com)">
+&#x20;   \<img src="[https://img.shields.io/badge/Website-Visit_my_portfolio-31D7FF?style=for-the-badge&logo=googlechrome&logoColor=050816](https://img.shields.io/badge/Website-Visit_my_portfolio-31D7FF?style=for-the-badge\&logo=googlechrome\&logoColor=050816)" alt="Website" />
+&#x20; \</a>
+\</p>
+
+\<div align="center">
+&#x20; \<h3>Build. Experiment. Automate. Improve.\</h3>
+\</div>
